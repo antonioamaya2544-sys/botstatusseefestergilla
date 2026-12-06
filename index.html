@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090b">
+    <title>Discloud Monitor</title>
+    <link rel="icon" href="assets/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="background-glow"></div>
+
+    <header class="navbar">
+        <a class="brand" href="#">
+            <div class="brand-icon">D</div>
+            <span>discloud<span class="brand-muted">.monitor</span></span>
+        </a>
+
+        <div class="nav-right">
+            <span class="live-indicator"></span>
+            <span>LIVE MONITOR</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <div>
+                <div class="eyebrow">BOT INFRASTRUCTURE</div>
+                <h1>System overview<span>.</span></h1>
+                <p>Real-time monitoring for your Discord bot.</p>
+            </div>
+            <div class="updated">
+                <span>LAST CHECK</span>
+                <strong id="lastCheck">Waiting...</strong>
+            </div>
+        </section>
+
+        <section class="status-card">
+            <div class="status-content">
+                <div class="status-label">
+                    <span class="status-dot" id="statusDot"></span>
+                    APPLICATION STATUS
+                </div>
+
+                <h2 id="statusText">CONNECTING</h2>
+                <p id="statusDescription">Waiting for backend connection...</p>
+            </div>
+
+            <div class="status-visual">
+                <div class="pulse-ring"></div>
+                <div class="server-icon">⌘</div>
+            </div>
+        </section>
+
+        <section class="section-heading">
+            <div>
+                <h3>Performance metrics</h3>
+                <p>Application information</p>
+            </div>
+            <span class="refresh-label">AUTO REFRESH · 30S</span>
+        </section>
+
+        <section class="metrics-grid">
+            <article class="metric-card">
+                <div class="metric-top">
+                    <span>CPU USAGE</span>
+                    <span class="metric-icon">⌁</span>
+                </div>
+                <div class="metric-value" id="cpu">--<small>%</small></div>
+                <div class="metric-footer">Processor utilization</div>
+            </article>
+
+            <article class="metric-card">
+                <div class="metric-top">
+                    <span>RAM USAGE</span>
+                    <span class="metric-icon">▤</span>
+                </div>
+                <div class="metric-value" id="ram">--<small>MB</small></div>
+                <div class="metric-footer">Memory consumption</div>
+            </article>
+
+            <article class="metric-card">
+                <div class="metric-top">
+                    <span>UPTIME</span>
+                    <span class="metric-icon">◷</span>
+                </div>
+                <div class="metric-value uptime-value" id="uptime">--</div>
+                <div class="metric-footer">Application runtime</div>
+            </article>
+
+            <article class="metric-card">
+                <div class="metric-top">
+                    <span>APP ID</span>
+                    <span class="metric-icon">⌗</span>
+                </div>
+                <div class="metric-value app-id">1796582375016</div>
+                <div class="metric-footer">Discloud application</div>
+            </article>
+        </section>
+
+        <section class="bottom-grid">
+            <article class="info-card">
+                <div class="section-heading">
+                    <div>
+                        <h3>Application details</h3>
+                        <p>Hosting information</p>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <span>Platform</span>
+                    <strong>Discloud</strong>
+                </div>
+                <div class="info-row">
+                    <span>Application ID</span>
+                    <strong>1796582375016</strong>
+                </div>
+                <div class="info-row">
+                    <span>Monitoring</span>
+                    <strong id="monitoring">Initializing</strong>
+                </div>
+                <div class="info-row">
+                    <span>Last response</span>
+                    <strong id="responseTime">--</strong>
+                </div>
+            </article>
+
+            <article class="info-card activity-card">
+                <div class="section-heading">
+                    <div>
+                        <h3>Activity</h3>
+                        <p>Recent monitoring events</p>
+                    </div>
+                </div>
+                <div id="activityList" class="activity-list">
+                    <div class="activity-item">
+                        <span class="activity-dot"></span>
+                        <div>
+                            <strong>Dashboard initialized</strong>
+                            <small>Waiting for backend</small>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <footer>
+            <span>DISCloud.MONITOR</span>
+            <span>BUILT FOR YOUR BOT <span class="footer-heart">♥</span></span>
+        </footer>
+    </main>
+</body>
+</html>
